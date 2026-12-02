@@ -1,71 +1,71 @@
 {
   "season": 2026,
-  "week": 10,
+  "week": 12,
   "poolName": "The COVID-12",
   "sourceUrl": "https://picks.cbssports.com/football/pickem/pools/kbxw63b2ge3dkmrzgm2dm===/standings",
-  "games": 14,
-  "updatedAt": "2026-11-17",
+  "games": 16,
+  "updatedAt": "2026-12-01",
   "standings": [
     {
-      "ownerName": "Freeman Puthavongsa",
-      "correct": 10,
-      "submitted": 14,
-      "incorrect": 4,
+      "ownerName": "Cody Box",
+      "correct": 11,
+      "submitted": 16,
+      "incorrect": 5,
       "missed": 0,
-      "seasonPoints": 101,
+      "seasonPoints": 120,
       "rank": 1
     },
     {
-      "ownerName": "Cody Box",
-      "correct": 8,
-      "submitted": 14,
+      "ownerName": "Freeman Puthavongsa",
+      "correct": 10,
+      "submitted": 16,
       "incorrect": 6,
       "missed": 0,
-      "seasonPoints": 100,
-      "rank": 2
+      "seasonPoints": 120,
+      "rank": 1
     },
     {
       "ownerName": "Brent Ogden",
-      "correct": 10,
-      "submitted": 14,
-      "incorrect": 4,
+      "correct": 11,
+      "submitted": 16,
+      "incorrect": 5,
       "missed": 0,
-      "seasonPoints": 97,
+      "seasonPoints": 118,
       "rank": 3
     },
     {
       "ownerName": "Met Nagatani",
-      "correct": 8,
-      "submitted": 14,
-      "incorrect": 6,
+      "correct": 12,
+      "submitted": 16,
+      "incorrect": 4,
       "missed": 0,
-      "seasonPoints": 94,
+      "seasonPoints": 116,
       "rank": 4
     },
     {
-      "ownerName": "Jeremy Ogden",
-      "correct": 9,
-      "submitted": 14,
-      "incorrect": 5,
-      "missed": 0,
-      "seasonPoints": 92,
+      "ownerName": "Justin Gutierrez",
+      "correct": 12,
+      "submitted": 15,
+      "incorrect": 3,
+      "missed": 1,
+      "seasonPoints": 114,
       "rank": 5
     },
     {
-      "ownerName": "Justin Gutierrez",
+      "ownerName": "Jeremy Ogden",
       "correct": 10,
-      "submitted": 14,
-      "incorrect": 4,
+      "submitted": 16,
+      "incorrect": 6,
       "missed": 0,
-      "seasonPoints": 92,
-      "rank": 5
+      "seasonPoints": 110,
+      "rank": 6
     },
     {
       "ownerName": "Garret Weber",
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 14,
+      "missed": 16,
       "seasonPoints": 22,
       "rank": 7
     },
@@ -74,7 +74,7 @@
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 14,
+      "missed": 16,
       "seasonPoints": 21,
       "rank": 8
     },
@@ -83,7 +83,7 @@
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 14,
+      "missed": 16,
       "seasonPoints": 20,
       "rank": 9
     },
@@ -92,7 +92,7 @@
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 14,
+      "missed": 16,
       "seasonPoints": 12,
       "rank": 10
     },
@@ -101,7 +101,7 @@
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 14,
+      "missed": 16,
       "seasonPoints": 0,
       "rank": 11
     },
@@ -110,7 +110,7 @@
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 14,
+      "missed": 16,
       "seasonPoints": 0,
       "rank": 11
     }
