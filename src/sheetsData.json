@@ -1,24 +1,24 @@
 {
   "Sheet1": [
     {
-      "Wins": 173,
+      "Wins": 174,
       "Owner": "Justin Gutierrez",
-      "Winning %": 0.6200716845878136
+      "Winning %": 0.6214285714285714
     },
     {
       "Wins": 160,
       "Owner": "Nick Hazen",
-      "Winning %": 0.5755395683453237
+      "Winning %": 0.5734767025089605
     },
     {
-      "Wins": 141,
+      "Wins": 142,
       "Owner": "Brent Ogden",
-      "Winning %": 0.5053763440860215
+      "Winning %": 0.5071428571428571
     },
     {
-      "Wins": 93,
+      "Wins": 94,
       "Owner": "Jeremy Ogden",
-      "Winning %": 0.49732620320855614
+      "Winning %": 0.5
     },
     {
       "Wins": 92,
@@ -33,12 +33,12 @@
     {
       "Wins": 86,
       "Owner": "Kristen Hazen",
-      "Winning %": 0.5375
+      "Winning %": 0.5341614906832298
     },
     {
       "Wins": 84,
       "Owner": "Kyle Kohlscheen",
-      "Winning %": 0.46408839779005523
+      "Winning %": 0.46153846153846156
     },
     {
       "Wins": 80,
@@ -58,27 +58,27 @@
     {
       "Wins": 64,
       "Owner": "Met Nagatani",
-      "Winning %": 0.4740740740740741
+      "Winning %": 0.47058823529411764
     },
     {
       "Wins": 44,
       "Owner": "Tom Courtney",
-      "Winning %": 0.5301204819277109
+      "Winning %": 0.5238095238095238
     },
     {
       "Wins": 40,
       "Owner": "Cody Box",
-      "Winning %": 0.47619047619047616
+      "Winning %": 0.47058823529411764
     },
     {
-      "Wins": 38,
+      "Wins": 39,
       "Owner": "Freeman Puthavongsa",
-      "Winning %": 0.4578313253012048
+      "Winning %": 0.4642857142857143
     },
     {
-      "Wins": 34,
+      "Wins": 35,
       "Owner": "Garret Weber",
-      "Winning %": 0.40963855421686746
+      "Winning %": 0.4166666666666667
     },
     {
       "Wins": 33,
@@ -92,13 +92,13 @@
     },
     {
       "Wins": 25,
-      "Owner": "Matt Jimenez",
-      "Winning %": 0.6410256410256411
+      "Owner": "Casey Splane",
+      "Winning %": 0.625
     },
     {
-      "Wins": 24,
-      "Owner": "Casey Splane",
-      "Winning %": 0.6153846153846154
+      "Wins": 25,
+      "Owner": "Matt Jimenez",
+      "Winning %": 0.6410256410256411
     },
     {
       "Wins": 19,
@@ -120,7 +120,12 @@
     {
       "Losses": 138,
       "Owner": "Brent Ogden",
-      "Winning %": 0.5053763440860215
+      "Winning %": 0.5071428571428571
+    },
+    {
+      "Losses": 119,
+      "Owner": "Nick Hazen",
+      "Winning %": 0.5734767025089605
     },
     {
       "Losses": 118,
@@ -128,34 +133,29 @@
       "Winning %": 0.40404040404040403
     },
     {
-      "Losses": 118,
-      "Owner": "Nick Hazen",
-      "Winning %": 0.5755395683453237
-    },
-    {
       "Losses": 106,
       "Owner": "Justin Gutierrez",
-      "Winning %": 0.6200716845878136
+      "Winning %": 0.6214285714285714
     },
     {
-      "Losses": 97,
+      "Losses": 98,
       "Owner": "Kyle Kohlscheen",
-      "Winning %": 0.46408839779005523
+      "Winning %": 0.46153846153846156
     },
     {
       "Losses": 94,
       "Owner": "Jeremy Ogden",
-      "Winning %": 0.49732620320855614
+      "Winning %": 0.5
     },
     {
-      "Losses": 74,
+      "Losses": 75,
       "Owner": "Kristen Hazen",
-      "Winning %": 0.5375
+      "Winning %": 0.5341614906832298
     },
     {
-      "Losses": 71,
+      "Losses": 72,
       "Owner": "Met Nagatani",
-      "Winning %": 0.4740740740740741
+      "Winning %": 0.47058823529411764
     },
     {
       "Losses": 70,
@@ -190,22 +190,22 @@
     {
       "Losses": 49,
       "Owner": "Garret Weber",
-      "Winning %": 0.40963855421686746
+      "Winning %": 0.4166666666666667
+    },
+    {
+      "Losses": 45,
+      "Owner": "Cody Box",
+      "Winning %": 0.47058823529411764
     },
     {
       "Losses": 45,
       "Owner": "Freeman Puthavongsa",
-      "Winning %": 0.4578313253012048
+      "Winning %": 0.4642857142857143
     },
     {
-      "Losses": 44,
-      "Owner": "Cody Box",
-      "Winning %": 0.47619047619047616
-    },
-    {
-      "Losses": 39,
+      "Losses": 40,
       "Owner": "Tom Courtney",
-      "Winning %": 0.5301204819277109
+      "Winning %": 0.5238095238095238
     },
     {
       "Losses": 30,
@@ -220,7 +220,7 @@
     {
       "Losses": 15,
       "Owner": "Casey Splane",
-      "Winning %": 0.6153846153846154
+      "Winning %": 0.625
     },
     {
       "Losses": 14,
@@ -239,7 +239,7 @@
       "Owner": "Justin Gutierrez"
     },
     {
-      "Times": 23,
+      "Times": 24,
       "Owner": "Brent Ogden"
     },
     {
@@ -491,6 +491,11 @@
     },
     {
       "Points": 2318,
+      "Owner": "Justin Gutierrez",
+      "Year": "2026"
+    },
+    {
+      "Points": 2318,
       "Owner": "Kristen Hazen",
       "Year": 2018
     },
@@ -518,6 +523,11 @@
       "Points": 2288.1,
       "Owner": "Brandon Becker",
       "Year": 2023
+    },
+    {
+      "Points": 2276.4,
+      "Owner": "Nick Hazen",
+      "Year": "2026"
     },
     {
       "Points": 2267,
@@ -553,16 +563,6 @@
       "Points": 2247,
       "Owner": "Bobby Killingbeck",
       "Year": 2016
-    },
-    {
-      "Points": 2243,
-      "Owner": "Freeman Puthavongsa",
-      "Year": 2020
-    },
-    {
-      "Points": 2239,
-      "Owner": "Brent Ogden",
-      "Year": 2020
     }
   ],
   "Sheet5": [
@@ -888,6 +888,11 @@
       "Year": 2023
     },
     {
+      "Losses": 11,
+      "Owner": "Tom Courtney",
+      "Year": "2026"
+    },
+    {
       "Losses": 10,
       "Owner": "Brandon Becker",
       "Year": 2019
@@ -956,11 +961,6 @@
       "Losses": 10,
       "Owner": "Tom Courtney",
       "Year": 2023
-    },
-    {
-      "Losses": 10,
-      "Owner": "Tom Courtney",
-      "Year": "2026"
     }
   ],
   "Sheet9": [
@@ -1229,9 +1229,9 @@
       "Year": 2017
     },
     {
-      "Points": 86.65,
-      "Owner": "Cody Box",
-      "Year": 2025
+      "Points": 82.3,
+      "Owner": "Tom Courtney",
+      "Year": "2026 Week 12"
     }
   ],
   "Sheet12": [
@@ -1242,16 +1242,16 @@
       "Owner": "Matt Jimenez"
     },
     {
-      "Winning %": 0.6200716845878136,
-      "Wins": 173,
-      "Losses": 106,
-      "Owner": "Justin Gutierrez"
-    },
-    {
-      "Winning %": 0.6153846153846154,
-      "Wins": 24,
+      "Winning %": 0.625,
+      "Wins": 25,
       "Losses": 15,
       "Owner": "Casey Splane"
+    },
+    {
+      "Winning %": 0.6214285714285714,
+      "Wins": 174,
+      "Losses": 106,
+      "Owner": "Justin Gutierrez"
     },
     {
       "Winning %": 0.5935483870967742,
@@ -1260,16 +1260,16 @@
       "Owner": "Bobby Killingbeck"
     },
     {
-      "Winning %": 0.5755395683453237,
-      "Wins": 160,
-      "Losses": 118,
-      "Owner": "Nick Hazen"
-    },
-    {
       "Winning %": 0.5736434108527132,
       "Wins": 74,
       "Losses": 55,
       "Owner": "Brooke-lynn Killingbeck"
+    },
+    {
+      "Winning %": 0.5734767025089605,
+      "Wins": 160,
+      "Losses": 119,
+      "Owner": "Nick Hazen"
     },
     {
       "Winning %": 0.5512820512820513,
@@ -1284,26 +1284,26 @@
       "Owner": "Curt Ogden"
     },
     {
-      "Winning %": 0.5375,
+      "Winning %": 0.5341614906832298,
       "Wins": 86,
-      "Losses": 74,
+      "Losses": 75,
       "Owner": "Kristen Hazen"
     },
     {
-      "Winning %": 0.5301204819277109,
+      "Winning %": 0.5238095238095238,
       "Wins": 44,
-      "Losses": 39,
+      "Losses": 40,
       "Owner": "Tom Courtney"
     },
     {
-      "Winning %": 0.5053763440860215,
-      "Wins": 141,
+      "Winning %": 0.5071428571428571,
+      "Wins": 142,
       "Losses": 138,
       "Owner": "Brent Ogden"
     },
     {
-      "Winning %": 0.49732620320855614,
-      "Wins": 93,
+      "Winning %": 0.5,
+      "Wins": 94,
       "Losses": 94,
       "Owner": "Jeremy Ogden"
     },
@@ -1314,21 +1314,27 @@
       "Owner": "Darrell Lomelino"
     },
     {
-      "Winning %": 0.47619047619047616,
+      "Winning %": 0.47058823529411764,
       "Wins": 40,
-      "Losses": 44,
+      "Losses": 45,
       "Owner": "Cody Box"
     },
     {
-      "Winning %": 0.4740740740740741,
+      "Winning %": 0.47058823529411764,
       "Wins": 64,
-      "Losses": 71,
+      "Losses": 72,
       "Owner": "Met Nagatani"
     },
     {
-      "Winning %": 0.46408839779005523,
+      "Winning %": 0.4642857142857143,
+      "Wins": 39,
+      "Losses": 45,
+      "Owner": "Freeman Puthavongsa"
+    },
+    {
+      "Winning %": 0.46153846153846156,
       "Wins": 84,
-      "Losses": 97,
+      "Losses": 98,
       "Owner": "Kyle Kohlscheen"
     },
     {
@@ -1338,14 +1344,8 @@
       "Owner": "Danny Culberson"
     },
     {
-      "Winning %": 0.4578313253012048,
-      "Wins": 38,
-      "Losses": 45,
-      "Owner": "Freeman Puthavongsa"
-    },
-    {
-      "Winning %": 0.40963855421686746,
-      "Wins": 34,
+      "Winning %": 0.4166666666666667,
+      "Wins": 35,
       "Losses": 49,
       "Owner": "Garret Weber"
     },
@@ -1454,40 +1454,40 @@
   ],
   "Sheet14": [
     {
-      "Points": 45904.55,
+      "Points": 46121.7,
       "Owner": "Justin Gutierrez",
       "Seasons": 22,
-      "Average/Season": 2086.57
+      "Average/Season": 2096.44
     },
     {
-      "Points": 43825.55,
+      "Points": 43986.25,
       "Owner": "Nick Hazen",
       "Seasons": 22,
-      "Average/Season": 1992.07
+      "Average/Season": 1999.38
     },
     {
-      "Points": 43659.35,
+      "Points": 43878.85,
       "Owner": "Brent Ogden",
       "Seasons": 22,
-      "Average/Season": 1984.52
+      "Average/Season": 1994.49
     },
     {
-      "Points": 32070.5,
+      "Points": 32258.05,
       "Owner": "Jeremy Ogden",
       "Seasons": 15,
-      "Average/Season": 2138.03
+      "Average/Season": 2150.54
     },
     {
-      "Points": 28473.7,
+      "Points": 28640.65,
       "Owner": "Kristen Hazen",
       "Seasons": 13,
-      "Average/Season": 2190.28
+      "Average/Season": 2203.13
     },
     {
-      "Points": 25751.2,
+      "Points": 25966.15,
       "Owner": "Kyle Kohlscheen",
       "Seasons": 14,
-      "Average/Season": 1839.37
+      "Average/Season": 1854.73
     },
     {
       "Points": 25278.65,
@@ -1496,10 +1496,10 @@
       "Average/Season": 1685.24
     },
     {
-      "Points": 24571.35,
+      "Points": 24739.45,
       "Owner": "Met Nagatani",
       "Seasons": 11,
-      "Average/Season": 2233.76
+      "Average/Season": 2249.04
     },
     {
       "Points": 23566.3,
@@ -1526,22 +1526,22 @@
       "Average/Season": 1937.55
     },
     {
-      "Points": 16196.15,
+      "Points": 16278.45,
       "Owner": "Tom Courtney",
       "Seasons": 7,
-      "Average/Season": 2313.74
+      "Average/Season": 2325.49
     },
     {
-      "Points": 15359.05,
+      "Points": 15507.8,
       "Owner": "Garret Weber",
       "Seasons": 7,
-      "Average/Season": 2194.15
+      "Average/Season": 2215.4
     },
     {
-      "Points": 15132.4,
+      "Points": 15349.75,
       "Owner": "Freeman Puthavongsa",
       "Seasons": 7,
-      "Average/Season": 2161.77
+      "Average/Season": 2192.82
     },
     {
       "Points": 15114.85,
@@ -1550,10 +1550,10 @@
       "Average/Season": 2159.26
     },
     {
-      "Points": 14757.2,
+      "Points": 14901.45,
       "Owner": "Cody Box",
       "Seasons": 7,
-      "Average/Season": 2108.17
+      "Average/Season": 2128.78
     },
     {
       "Points": 13265.75,
@@ -1574,10 +1574,10 @@
       "Average/Season": 3520.1
     },
     {
-      "Points": 6575.85,
+      "Points": 6791.85,
       "Owner": "Casey Splane",
       "Seasons": 3,
-      "Average/Season": 2191.95
+      "Average/Season": 2263.95
     },
     {
       "Points": 5791,
@@ -1612,11 +1612,11 @@
   ],
   "VPs": [
     {
-      "VPs": 89,
+      "VPs": 93,
       "Owner": "Chad",
       "Seasons (of 3)": 2,
       "Year 1": 48,
-      "Year 2": 41,
+      "Year 2": 45,
       "Year 3": "",
       "Week 1": 3,
       "Week 2": 4,
@@ -1629,16 +1629,16 @@
       "Week 9": 4,
       "Week 10": 0,
       "Week 11": 5,
-      "Week 12": "",
+      "Week 12": 4,
       "Week 13": "",
       "Week 14": ""
     },
     {
-      "VPs": 68,
+      "VPs": 70,
       "Owner": "Justin",
       "Seasons (of 3)": 2,
       "Year 1": 31,
-      "Year 2": 37,
+      "Year 2": 39,
       "Year 3": "",
       "Week 1": 5,
       "Week 2": 1,
@@ -1651,7 +1651,7 @@
       "Week 9": 4,
       "Week 10": 4,
       "Week 11": 4,
-      "Week 12": "",
+      "Week 12": 2,
       "Week 13": "",
       "Week 14": ""
     },
@@ -1673,16 +1673,16 @@
       "Week 9": 1,
       "Week 10": 3,
       "Week 11": 1,
-      "Week 12": "",
+      "Week 12": 0,
       "Week 13": "",
       "Week 14": ""
     },
     {
-      "VPs": 53,
+      "VPs": 57,
       "Owner": "Jeremy",
       "Seasons (of 3)": 2,
       "Year 1": 32,
-      "Year 2": 21,
+      "Year 2": 25,
       "Year 3": "",
       "Week 1": 2,
       "Week 2": 4,
@@ -1695,16 +1695,16 @@
       "Week 9": 0,
       "Week 10": 2,
       "Week 11": 4,
-      "Week 12": "",
+      "Week 12": 4,
       "Week 13": "",
       "Week 14": ""
     },
     {
-      "VPs": 53,
+      "VPs": 54,
       "Owner": "Met",
       "Seasons (of 3)": 2,
       "Year 1": 28,
-      "Year 2": 25,
+      "Year 2": 26,
       "Year 3": "",
       "Week 1": 1,
       "Week 2": 0,
@@ -1717,16 +1717,16 @@
       "Week 9": 2,
       "Week 10": 3,
       "Week 11": 4,
-      "Week 12": "",
+      "Week 12": 1,
       "Week 13": "",
       "Week 14": ""
     },
     {
-      "VPs": 52,
+      "VPs": 53,
       "Owner": "Gary",
       "Seasons (of 3)": 2,
       "Year 1": 27,
-      "Year 2": 25,
+      "Year 2": 26,
       "Year 3": "",
       "Week 1": 0,
       "Week 2": 3,
@@ -1739,7 +1739,29 @@
       "Week 9": 4,
       "Week 10": 4,
       "Week 11": 0,
-      "Week 12": "",
+      "Week 12": 1,
+      "Week 13": "",
+      "Week 14": ""
+    },
+    {
+      "VPs": 53,
+      "Owner": "Tom",
+      "Seasons (of 3)": 2,
+      "Year 1": 30,
+      "Year 2": 23,
+      "Year 3": "",
+      "Week 1": 0,
+      "Week 2": 4,
+      "Week 3": 4,
+      "Week 4": 3,
+      "Week 5": 2,
+      "Week 6": 0,
+      "Week 7": 0,
+      "Week 8": 0,
+      "Week 9": 1,
+      "Week 10": 4,
+      "Week 11": 2,
+      "Week 12": 3,
       "Week 13": "",
       "Week 14": ""
     },
@@ -1761,38 +1783,16 @@
       "Week 9": 3,
       "Week 10": 0,
       "Week 11": 0,
-      "Week 12": "",
+      "Week 12": 0,
       "Week 13": "",
       "Week 14": ""
     },
     {
-      "VPs": 50,
-      "Owner": "Tom",
-      "Seasons (of 3)": 2,
-      "Year 1": 30,
-      "Year 2": 20,
-      "Year 3": "",
-      "Week 1": 0,
-      "Week 2": 4,
-      "Week 3": 4,
-      "Week 4": 3,
-      "Week 5": 2,
-      "Week 6": 0,
-      "Week 7": 0,
-      "Week 8": 0,
-      "Week 9": 1,
-      "Week 10": 4,
-      "Week 11": 2,
-      "Week 12": "",
-      "Week 13": "",
-      "Week 14": ""
-    },
-    {
-      "VPs": 48,
+      "VPs": 49,
       "Owner": "Brooke-Lynn",
       "Seasons (of 3)": 2,
       "Year 1": 24,
-      "Year 2": 24,
+      "Year 2": 25,
       "Year 3": "",
       "Week 1": 3,
       "Week 2": 1,
@@ -1805,7 +1805,7 @@
       "Week 9": 1,
       "Week 10": 1,
       "Week 11": 4,
-      "Week 12": "",
+      "Week 12": 1,
       "Week 13": "",
       "Week 14": ""
     },
@@ -1827,16 +1827,16 @@
       "Week 9": 4,
       "Week 10": 3,
       "Week 11": 0,
-      "Week 12": "",
+      "Week 12": 0,
       "Week 13": "",
       "Week 14": ""
     },
     {
-      "VPs": 31,
+      "VPs": 35,
       "Owner": "Jimmy",
       "Seasons (of 3)": 2,
       "Year 1": 17,
-      "Year 2": 14,
+      "Year 2": 18,
       "Year 3": "",
       "Week 1": 4,
       "Week 2": 3,
@@ -1849,16 +1849,16 @@
       "Week 9": 0,
       "Week 10": 0,
       "Week 11": 0,
-      "Week 12": "",
+      "Week 12": 4,
       "Week 13": "",
       "Week 14": ""
     },
     {
-      "VPs": 21,
+      "VPs": 25,
       "Owner": "Jake",
       "Seasons (of 3)": 2,
       "Year 1": 9,
-      "Year 2": 12,
+      "Year 2": 16,
       "Year 3": "",
       "Week 1": 3,
       "Week 2": 0,
@@ -1871,7 +1871,7 @@
       "Week 9": 0,
       "Week 10": 0,
       "Week 11": 4,
-      "Week 12": "",
+      "Week 12": 4,
       "Week 13": "",
       "Week 14": ""
     }

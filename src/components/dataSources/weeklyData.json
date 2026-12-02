@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "week": 11,
-  "generatedAt": "2026-11-25T00:12:59.773Z",
+  "week": 12,
+  "generatedAt": "2026-12-02T03:17:49.053Z",
   "espn": {
     "standings": [
       {
@@ -10,26 +10,26 @@
         "ownerName": "Nicholas Hazen",
         "division": "Owners",
         "rank": 1,
-        "pointsFor": 2115.7,
+        "pointsFor": 2276.4,
         "wins": 9,
-        "losses": 2,
+        "losses": 3,
         "record": {
-          "record": "9-2",
-          "winPercentage": ".818"
+          "record": "9-3",
+          "winPercentage": ".750"
         }
       },
       {
-        "id": 24,
-        "teamName": "*Show Stopper*",
-        "ownerName": "Kristen Hazen",
+        "id": 1,
+        "teamName": "Big Nix Energy",
+        "ownerName": "Brent Ogden",
         "division": "Players",
         "rank": 2,
-        "pointsFor": 1929.7,
-        "wins": 7,
+        "pointsFor": 2073.35,
+        "wins": 8,
         "losses": 4,
         "record": {
-          "record": "7-4",
-          "winPercentage": ".636"
+          "record": "8-4",
+          "winPercentage": ".667"
         }
       },
       {
@@ -38,40 +38,26 @@
         "ownerName": "Justin Gutierrez",
         "division": "Owners",
         "rank": 3,
-        "pointsFor": 2100.85,
-        "wins": 7,
+        "pointsFor": 2318,
+        "wins": 8,
         "losses": 4,
         "record": {
-          "record": "7-4",
-          "winPercentage": ".636"
+          "record": "8-4",
+          "winPercentage": ".667"
         }
       },
       {
-        "id": 1,
-        "teamName": "Big Nix Energy",
-        "ownerName": "Brent Ogden",
+        "id": 24,
+        "teamName": "*Show Stopper*",
+        "ownerName": "Kristen Hazen",
         "division": "Players",
         "rank": 4,
-        "pointsFor": 1853.85,
+        "pointsFor": 2096.65,
         "wins": 7,
-        "losses": 4,
-        "record": {
-          "record": "7-4",
-          "winPercentage": ".636"
-        }
-      },
-      {
-        "id": 25,
-        "teamName": "Slap And Tickle",
-        "ownerName": "Cody Box",
-        "division": "Owners",
-        "rank": 5,
-        "pointsFor": 1898.4,
-        "wins": 6,
         "losses": 5,
         "record": {
-          "record": "6-5",
-          "winPercentage": ".545"
+          "record": "7-5",
+          "winPercentage": ".583"
         }
       },
       {
@@ -79,13 +65,27 @@
         "teamName": "Half Chubb",
         "ownerName": "casey splane",
         "division": "Owners",
-        "rank": 6,
-        "pointsFor": 1860.55,
-        "wins": 6,
+        "rank": 5,
+        "pointsFor": 2076.55,
+        "wins": 7,
         "losses": 5,
         "record": {
-          "record": "6-5",
-          "winPercentage": ".545"
+          "record": "7-5",
+          "winPercentage": ".583"
+        }
+      },
+      {
+        "id": 25,
+        "teamName": "Slap And Tickle",
+        "ownerName": "Cody Box",
+        "division": "Owners",
+        "rank": 6,
+        "pointsFor": 2042.65,
+        "wins": 6,
+        "losses": 6,
+        "record": {
+          "record": "6-6",
+          "winPercentage": ".500"
         }
       },
       {
@@ -94,26 +94,12 @@
         "ownerName": "Methuen Nagatani",
         "division": "Owners",
         "rank": 7,
-        "pointsFor": 1832.25,
+        "pointsFor": 2000.35,
         "wins": 6,
-        "losses": 5,
-        "record": {
-          "record": "6-5",
-          "winPercentage": ".545"
-        }
-      },
-      {
-        "id": 17,
-        "teamName": "Schlittin Rice",
-        "ownerName": "Kyle Kohlscheen",
-        "division": "Players",
-        "rank": 8,
-        "pointsFor": 1913.95,
-        "wins": 5,
         "losses": 6,
         "record": {
-          "record": "5-6",
-          "winPercentage": ".455"
+          "record": "6-6",
+          "winPercentage": ".500"
         }
       },
       {
@@ -121,13 +107,27 @@
         "teamName": "Commando Rice @ Dice",
         "ownerName": "Freeman Puthavongsa",
         "division": "Players",
-        "rank": 9,
-        "pointsFor": 1635.55,
-        "wins": 5,
+        "rank": 8,
+        "pointsFor": 1852.9,
+        "wins": 6,
         "losses": 6,
         "record": {
-          "record": "5-6",
-          "winPercentage": ".455"
+          "record": "6-6",
+          "winPercentage": ".500"
+        }
+      },
+      {
+        "id": 17,
+        "teamName": "Schlittin Rice",
+        "ownerName": "Kyle Kohlscheen",
+        "division": "Players",
+        "rank": 9,
+        "pointsFor": 2128.9,
+        "wins": 5,
+        "losses": 7,
+        "record": {
+          "record": "5-7",
+          "winPercentage": ".417"
         }
       },
       {
@@ -136,12 +136,12 @@
         "ownerName": "Jeremy Ogden",
         "division": "Owners",
         "rank": 10,
-        "pointsFor": 1787.35,
-        "wins": 4,
+        "pointsFor": 1974.9,
+        "wins": 5,
         "losses": 7,
         "record": {
-          "record": "4-7",
-          "winPercentage": ".364"
+          "record": "5-7",
+          "winPercentage": ".417"
         }
       },
       {
@@ -150,12 +150,12 @@
         "ownerName": "Garret Weber",
         "division": "Players",
         "rank": 11,
-        "pointsFor": 1686.95,
-        "wins": 3,
+        "pointsFor": 1835.7,
+        "wins": 4,
         "losses": 8,
         "record": {
-          "record": "3-8",
-          "winPercentage": ".273"
+          "record": "4-8",
+          "winPercentage": ".333"
         }
       },
       {
@@ -164,12 +164,12 @@
         "ownerName": "Tom Courtney",
         "division": "Players",
         "rank": 12,
-        "pointsFor": 1385.95,
+        "pointsFor": 1468.25,
         "wins": 1,
-        "losses": 10,
+        "losses": 11,
         "record": {
-          "record": "1-10",
-          "winPercentage": ".091"
+          "record": "1-11",
+          "winPercentage": ".083"
         }
       }
     ],
@@ -193,13 +193,13 @@
           "id": 26,
           "teamName": "For Kyren Out Loud",
           "ownerName": "Methuen Nagatani",
-          "score": 157.6
+          "score": 168.1
         },
         "away": {
-          "id": 1,
-          "teamName": "Big Nix Energy",
-          "ownerName": "Brent Ogden",
-          "score": 159.75
+          "id": 30,
+          "teamName": "Half Chubb",
+          "ownerName": "casey splane",
+          "score": 216
         },
         "winner": "AWAY"
       },
@@ -208,13 +208,13 @@
           "id": 18,
           "teamName": "Got That Dog In Him",
           "ownerName": "Justin Gutierrez",
-          "score": 223
+          "score": 217.15
         },
         "away": {
-          "id": 30,
-          "teamName": "Half Chubb",
-          "ownerName": "casey splane",
-          "score": 167.15
+          "id": 7,
+          "teamName": "Parker The Show",
+          "ownerName": "Nicholas Hazen",
+          "score": 160.7
         },
         "winner": "HOME"
       },
@@ -223,13 +223,13 @@
           "id": 25,
           "teamName": "Slap And Tickle",
           "ownerName": "Cody Box",
-          "score": 134.05
+          "score": 144.25
         },
         "away": {
-          "id": 7,
-          "teamName": "Parker The Show",
-          "ownerName": "Nicholas Hazen",
-          "score": 150.1
+          "id": 28,
+          "teamName": "Commando Rice @ Dice",
+          "ownerName": "Freeman Puthavongsa",
+          "score": 217.35
         },
         "winner": "AWAY"
       },
@@ -238,13 +238,13 @@
           "id": 24,
           "teamName": "*Show Stopper*",
           "ownerName": "Kristen Hazen",
-          "score": 147.35
+          "score": 166.95
         },
         "away": {
-          "id": 28,
-          "teamName": "Commando Rice @ Dice",
-          "ownerName": "Freeman Puthavongsa",
-          "score": 160
+          "id": 21,
+          "teamName": "Smoking Split Lickers",
+          "ownerName": "Jeremy Ogden",
+          "score": 187.55
         },
         "winner": "AWAY"
       },
@@ -253,13 +253,13 @@
           "id": 23,
           "teamName": "Thomas The Pain Train",
           "ownerName": "Tom Courtney",
-          "score": 108.25
+          "score": 82.3
         },
         "away": {
-          "id": 21,
-          "teamName": "Smoking Split Lickers",
-          "ownerName": "Jeremy Ogden",
-          "score": 142.4
+          "id": 29,
+          "teamName": "Rebuilding Year",
+          "ownerName": "Garret Weber",
+          "score": 148.75
         },
         "winner": "AWAY"
       },
@@ -268,55 +268,55 @@
           "id": 17,
           "teamName": "Schlittin Rice",
           "ownerName": "Kyle Kohlscheen",
-          "score": 217.45
+          "score": 214.95
         },
         "away": {
-          "id": 29,
-          "teamName": "Rebuilding Year",
-          "ownerName": "Garret Weber",
-          "score": 139.25
+          "id": 1,
+          "teamName": "Big Nix Energy",
+          "ownerName": "Brent Ogden",
+          "score": 219.5
         },
-        "winner": "HOME"
+        "winner": "AWAY"
       }
     ],
     "awards": [
       {
         "title": "High Points",
-        "name": "Justin Gutierrez",
-        "details": "223 points"
+        "name": "Brent Ogden",
+        "details": "219.5 points"
       },
       {
         "title": "Tim Tebow \"Praise Jesus\" Award",
-        "name": "Dak Prescott",
-        "details": "58.9 points"
+        "name": "Jahmyr Gibbs",
+        "details": "72.45 points"
       },
       {
         "title": "Big Ben’s \"Buy me Dinner First\" Award",
-        "name": "Garret Weber",
-        "details": "Lost to Kyle Kohlscheen by 78.2 points"
+        "name": "Cody Box",
+        "details": "Lost to Freeman Puthavongsa by 73.1 points"
       },
       {
         "title": "Pot of Gold Award",
-        "name": "casey splane",
-        "details": "Lost to Justin Gutierrez 223 to 167.15"
+        "name": "Kyle Kohlscheen",
+        "details": "Lost to Brent Ogden 219.5 to 214.95"
       },
       {
         "title": "Aaron Hernandez Hangin’ Tough Award",
-        "name": "Methuen Nagatani",
-        "details": "Lost to Brent Ogden by 2.15 points"
+        "name": "Kyle Kohlscheen",
+        "details": "Lost to Brent Ogden by 4.55 points"
       }
     ],
     "offenseStars": [
-      "Dak Prescott - 58.9 points",
-      "Jonah Coleman - 45.9 points",
-      "Patrick Mahomes - 43 points",
-      "Jared Goff - 40.45 points"
+      "Jahmyr Gibbs - 72.45 points",
+      "DeVonta Smith - 63.8 points",
+      "Chuba Hubbard - 55.25 points",
+      "Rhamondre Stevenson - 51.5 points"
     ],
     "defenseStars": [
-      "Bears D/ST - 21.25 points",
-      "Broncos D/ST - 21 points",
-      "Jets D/ST - 16.5 points",
-      "Texans D/ST - 14.5 points"
+      "Steelers D/ST - 25.75 points",
+      "49ers D/ST - 25.25 points",
+      "Commanders D/ST - 23.75 points",
+      "Vikings D/ST - 22.5 points"
     ],
     "completedWeeks": [
       {
@@ -901,6 +901,59 @@
             "score": 139.25
           }
         ]
+      },
+      {
+        "week": 12,
+        "results": [
+          {
+            "ownerName": "Methuen Nagatani",
+            "score": 168.1
+          },
+          {
+            "ownerName": "casey splane",
+            "score": 216
+          },
+          {
+            "ownerName": "Justin Gutierrez",
+            "score": 217.15
+          },
+          {
+            "ownerName": "Nicholas Hazen",
+            "score": 160.7
+          },
+          {
+            "ownerName": "Cody Box",
+            "score": 144.25
+          },
+          {
+            "ownerName": "Freeman Puthavongsa",
+            "score": 217.35
+          },
+          {
+            "ownerName": "Kristen Hazen",
+            "score": 166.95
+          },
+          {
+            "ownerName": "Jeremy Ogden",
+            "score": 187.55
+          },
+          {
+            "ownerName": "Tom Courtney",
+            "score": 82.3
+          },
+          {
+            "ownerName": "Garret Weber",
+            "score": 148.75
+          },
+          {
+            "ownerName": "Kyle Kohlscheen",
+            "score": 214.95
+          },
+          {
+            "ownerName": "Brent Ogden",
+            "score": 219.5
+          }
+        ]
       }
     ],
     "currentWeekResults": [
@@ -908,73 +961,73 @@
         "id": 26,
         "teamName": "For Kyren Out Loud",
         "ownerName": "Methuen Nagatani",
-        "score": 157.6
-      },
-      {
-        "id": 1,
-        "teamName": "Big Nix Energy",
-        "ownerName": "Brent Ogden",
-        "score": 159.75
-      },
-      {
-        "id": 18,
-        "teamName": "Got That Dog In Him",
-        "ownerName": "Justin Gutierrez",
-        "score": 223
+        "score": 168.1
       },
       {
         "id": 30,
         "teamName": "Half Chubb",
         "ownerName": "casey splane",
-        "score": 167.15
+        "score": 216
       },
       {
-        "id": 25,
-        "teamName": "Slap And Tickle",
-        "ownerName": "Cody Box",
-        "score": 134.05
+        "id": 18,
+        "teamName": "Got That Dog In Him",
+        "ownerName": "Justin Gutierrez",
+        "score": 217.15
       },
       {
         "id": 7,
         "teamName": "Parker The Show",
         "ownerName": "Nicholas Hazen",
-        "score": 150.1
+        "score": 160.7
       },
       {
-        "id": 24,
-        "teamName": "*Show Stopper*",
-        "ownerName": "Kristen Hazen",
-        "score": 147.35
+        "id": 25,
+        "teamName": "Slap And Tickle",
+        "ownerName": "Cody Box",
+        "score": 144.25
       },
       {
         "id": 28,
         "teamName": "Commando Rice @ Dice",
         "ownerName": "Freeman Puthavongsa",
-        "score": 160
+        "score": 217.35
       },
       {
-        "id": 23,
-        "teamName": "Thomas The Pain Train",
-        "ownerName": "Tom Courtney",
-        "score": 108.25
+        "id": 24,
+        "teamName": "*Show Stopper*",
+        "ownerName": "Kristen Hazen",
+        "score": 166.95
       },
       {
         "id": 21,
         "teamName": "Smoking Split Lickers",
         "ownerName": "Jeremy Ogden",
-        "score": 142.4
+        "score": 187.55
       },
       {
-        "id": 17,
-        "teamName": "Schlittin Rice",
-        "ownerName": "Kyle Kohlscheen",
-        "score": 217.45
+        "id": 23,
+        "teamName": "Thomas The Pain Train",
+        "ownerName": "Tom Courtney",
+        "score": 82.3
       },
       {
         "id": 29,
         "teamName": "Rebuilding Year",
         "ownerName": "Garret Weber",
-        "score": 139.25
+        "score": 148.75
+      },
+      {
+        "id": 17,
+        "teamName": "Schlittin Rice",
+        "ownerName": "Kyle Kohlscheen",
+        "score": 214.95
+      },
+      {
+        "id": 1,
+        "teamName": "Big Nix Energy",
+        "ownerName": "Brent Ogden",
+        "score": 219.5
       }
     ]
   },
@@ -986,11 +1039,11 @@
         "ownerName": "Chad Marchand",
         "division": "Hangman’s Row",
         "rank": 1,
-        "pointsFor": 2980.95,
+        "pointsFor": 3275.45,
         "record": {
-          "record": "10-1",
-          "winPercentage": ".909",
-          "victoryPoints": "41"
+          "record": "11-1",
+          "winPercentage": ".917",
+          "victoryPoints": "45"
         }
       },
       {
@@ -999,11 +1052,11 @@
         "ownerName": "Justin Gutierrez",
         "division": "Hangman’s Row",
         "rank": 2,
-        "pointsFor": 2962.45,
+        "pointsFor": 3167.1,
         "record": {
-          "record": "8-3",
-          "winPercentage": ".727",
-          "victoryPoints": "37"
+          "record": "9-3",
+          "winPercentage": ".750",
+          "victoryPoints": "39"
         }
       },
       {
@@ -1012,10 +1065,36 @@
         "ownerName": "Gary Garcia",
         "division": "The Gallows Gate",
         "rank": 3,
-        "pointsFor": 2656.6,
+        "pointsFor": 2877.35,
         "record": {
-          "record": "6-5",
-          "winPercentage": ".545",
+          "record": "6-6",
+          "winPercentage": ".500",
+          "victoryPoints": "26"
+        }
+      },
+      {
+        "franchiseId": "0012",
+        "teamName": "Kishi Kaisai",
+        "ownerName": "Met Nagatani",
+        "division": "The Gallows Gate",
+        "rank": 4,
+        "pointsFor": 2594.5,
+        "record": {
+          "record": "7-5",
+          "winPercentage": ".583",
+          "victoryPoints": "26"
+        }
+      },
+      {
+        "franchiseId": "0005",
+        "teamName": "H-Town Honeys",
+        "ownerName": "Brooke-Lynn Killingbeck",
+        "division": "The Gallows Gate",
+        "rank": 5,
+        "pointsFor": 2860.75,
+        "record": {
+          "record": "6-6",
+          "winPercentage": ".500",
           "victoryPoints": "25"
         }
       },
@@ -1024,38 +1103,12 @@
         "teamName": "*Showstopper*",
         "ownerName": "Kristen Hazen",
         "division": "Hangman’s Row",
-        "rank": 4,
-        "pointsFor": 2595.4,
-        "record": {
-          "record": "6-5",
-          "winPercentage": ".545",
-          "victoryPoints": "25"
-        }
-      },
-      {
-        "franchiseId": "0012",
-        "teamName": "Kishi Kaisai",
-        "ownerName": "Met Nagatani",
-        "division": "The Gallows Gate",
-        "rank": 5,
-        "pointsFor": 2383.75,
-        "record": {
-          "record": "7-4",
-          "winPercentage": ".636",
-          "victoryPoints": "25"
-        }
-      },
-      {
-        "franchiseId": "0005",
-        "teamName": "H-Town Honeys",
-        "ownerName": "Brooke-Lynn Killingbeck",
-        "division": "The Gallows Gate",
         "rank": 6,
-        "pointsFor": 2592.35,
+        "pointsFor": 2773.15,
         "record": {
-          "record": "6-5",
-          "winPercentage": ".545",
-          "victoryPoints": "24"
+          "record": "6-6",
+          "winPercentage": ".500",
+          "victoryPoints": "25"
         }
       },
       {
@@ -1064,11 +1117,11 @@
         "ownerName": "Jeremy Ogden",
         "division": "Hangman’s Row",
         "rank": 7,
-        "pointsFor": 2477.05,
+        "pointsFor": 2754.4,
         "record": {
-          "record": "4-7",
-          "winPercentage": ".364",
-          "victoryPoints": "21"
+          "record": "5-7",
+          "winPercentage": ".417",
+          "victoryPoints": "25"
         }
       },
       {
@@ -1077,11 +1130,37 @@
         "ownerName": "Tom Courtney",
         "division": "The Gallows Gate",
         "rank": 8,
-        "pointsFor": 2502.6,
+        "pointsFor": 2757.1,
         "record": {
-          "record": "4-7",
-          "winPercentage": ".364",
-          "victoryPoints": "20"
+          "record": "5-7",
+          "winPercentage": ".417",
+          "victoryPoints": "23"
+        }
+      },
+      {
+        "franchiseId": "0009",
+        "teamName": "Team Cunningham",
+        "ownerName": "Jimmy Cunningham",
+        "division": "The Gallows Gate",
+        "rank": 9,
+        "pointsFor": 2377.05,
+        "record": {
+          "record": "6-6",
+          "winPercentage": ".500",
+          "victoryPoints": "18"
+        }
+      },
+      {
+        "franchiseId": "0006",
+        "teamName": "Old Chode",
+        "ownerName": "Jake Killingbeck",
+        "division": "The Gallows Gate",
+        "rank": 10,
+        "pointsFor": 2695.45,
+        "record": {
+          "record": "3-9",
+          "winPercentage": ".250",
+          "victoryPoints": "16"
         }
       },
       {
@@ -1089,11 +1168,11 @@
         "teamName": "The Show",
         "ownerName": "Nick Hazen",
         "division": "Hangman’s Row",
-        "rank": 9,
-        "pointsFor": 2334.7,
+        "rank": 11,
+        "pointsFor": 2529.3,
         "record": {
-          "record": "4-7",
-          "winPercentage": ".364",
+          "record": "4-8",
+          "winPercentage": ".333",
           "victoryPoints": "16"
         }
       },
@@ -1102,38 +1181,12 @@
         "teamName": "Big Nix Energy",
         "ownerName": "Brent Ogden",
         "division": "Hangman’s Row",
-        "rank": 10,
-        "pointsFor": 2286.35,
-        "record": {
-          "record": "4-7",
-          "winPercentage": ".364",
-          "victoryPoints": "14"
-        }
-      },
-      {
-        "franchiseId": "0009",
-        "teamName": "Team Cunningham",
-        "ownerName": "Jimmy Cunningham",
-        "division": "The Gallows Gate",
-        "rank": 11,
-        "pointsFor": 2087.05,
-        "record": {
-          "record": "5-6",
-          "winPercentage": ".455",
-          "victoryPoints": "14"
-        }
-      },
-      {
-        "franchiseId": "0006",
-        "teamName": "Old Chode",
-        "ownerName": "Jake Killingbeck",
-        "division": "The Gallows Gate",
         "rank": 12,
-        "pointsFor": 2420.3,
+        "pointsFor": 2466,
         "record": {
-          "record": "2-9",
-          "winPercentage": ".182",
-          "victoryPoints": "12"
+          "record": "4-8",
+          "winPercentage": ".333",
+          "victoryPoints": "14"
         }
       }
     ],
@@ -1143,13 +1196,13 @@
           {
             "franchiseId": "0008",
             "teamName": "The Chadahoochie Coochie Munchers",
-            "score": 281.75,
+            "score": 294.5,
             "result": "W"
           },
           {
-            "franchiseId": "0003",
-            "teamName": "The Show",
-            "score": 168.7,
+            "franchiseId": "0004",
+            "teamName": "*Showstopper*",
+            "score": 177.75,
             "result": "L"
           }
         ]
@@ -1157,32 +1210,32 @@
       {
         "teams": [
           {
+            "franchiseId": "0003",
+            "teamName": "The Show",
+            "score": 194.6,
+            "result": "L"
+          },
+          {
             "franchiseId": "0010",
             "teamName": "Smoking Split Lickers",
-            "score": 220.95,
+            "score": 277.35,
+            "result": "W"
+          }
+        ]
+      },
+      {
+        "teams": [
+          {
+            "franchiseId": "0011",
+            "teamName": "Got That Dog In Him",
+            "score": 204.65,
             "result": "W"
           },
           {
             "franchiseId": "0001",
             "teamName": "Big Nix Energy",
-            "score": 199.8,
+            "score": 179.65,
             "result": "L"
-          }
-        ]
-      },
-      {
-        "teams": [
-          {
-            "franchiseId": "0004",
-            "teamName": "*Showstopper*",
-            "score": 216.55,
-            "result": "L"
-          },
-          {
-            "franchiseId": "0011",
-            "teamName": "Got That Dog In Him",
-            "score": 219.9,
-            "result": "W"
           }
         ]
       },
@@ -1191,13 +1244,13 @@
           {
             "franchiseId": "0006",
             "teamName": "Old Chode",
-            "score": 250.25,
+            "score": 275.15,
             "result": "W"
           },
           {
-            "franchiseId": "0002",
-            "teamName": "All Whites",
-            "score": 207.8,
+            "franchiseId": "0005",
+            "teamName": "H-Town Honeys",
+            "score": 268.4,
             "result": "L"
           }
         ]
@@ -1205,31 +1258,31 @@
       {
         "teams": [
           {
+            "franchiseId": "0002",
+            "teamName": "All Whites",
+            "score": 254.5,
+            "result": "W"
+          },
+          {
             "franchiseId": "0007",
             "teamName": "Garcia Zias ",
-            "score": 194.65,
+            "score": 220.75,
             "result": "L"
+          }
+        ]
+      },
+      {
+        "teams": [
+          {
+            "franchiseId": "0009",
+            "teamName": "Team Cunningham",
+            "score": 290,
+            "result": "W"
           },
           {
             "franchiseId": "0012",
             "teamName": "Kishi Kaisai",
-            "score": 209.9,
-            "result": "W"
-          }
-        ]
-      },
-      {
-        "teams": [
-          {
-            "franchiseId": "0005",
-            "teamName": "H-Town Honeys",
-            "score": 249.6,
-            "result": "W"
-          },
-          {
-            "franchiseId": "0009",
-            "teamName": "Team Cunningham",
-            "score": 205.7,
+            "score": 210.75,
             "result": "L"
           }
         ]
