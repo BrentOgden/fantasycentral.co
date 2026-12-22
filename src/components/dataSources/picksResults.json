@@ -1,63 +1,63 @@
 {
   "season": 2026,
-  "week": 14,
+  "week": 15,
   "poolName": "The COVID-12",
   "sourceUrl": "https://picks.cbssports.com/football/pickem/pools/kbxw63b2ge3dkmrzgm2dm===/standings",
-  "games": 15,
-  "updatedAt": "2026-12-15",
+  "games": 16,
+  "updatedAt": "2026-12-22",
   "standings": [
     {
-      "ownerName": "Brent Ogden",
-      "correct": 11,
-      "submitted": 15,
-      "incorrect": 4,
+      "ownerName": "Cody Box",
+      "correct": 9,
+      "submitted": 16,
+      "incorrect": 7,
       "missed": 0,
-      "seasonPoints": 139,
+      "seasonPoints": 147,
       "rank": 1
     },
     {
       "ownerName": "Freeman Puthavongsa",
-      "correct": 10,
-      "submitted": 15,
-      "incorrect": 5,
+      "correct": 8,
+      "submitted": 16,
+      "incorrect": 8,
       "missed": 0,
-      "seasonPoints": 139,
+      "seasonPoints": 147,
       "rank": 1
     },
     {
-      "ownerName": "Cody Box",
-      "correct": 11,
-      "submitted": 15,
-      "incorrect": 4,
+      "ownerName": "Brent Ogden",
+      "correct": 6,
+      "submitted": 16,
+      "incorrect": 10,
       "missed": 0,
-      "seasonPoints": 138,
+      "seasonPoints": 145,
       "rank": 3
     },
     {
       "ownerName": "Met Nagatani",
-      "correct": 11,
-      "submitted": 15,
-      "incorrect": 4,
+      "correct": 10,
+      "submitted": 16,
+      "incorrect": 6,
       "missed": 0,
-      "seasonPoints": 134,
+      "seasonPoints": 144,
       "rank": 4
     },
     {
       "ownerName": "Justin Gutierrez",
-      "correct": 9,
-      "submitted": 15,
-      "incorrect": 6,
+      "correct": 8,
+      "submitted": 16,
+      "incorrect": 8,
       "missed": 0,
-      "seasonPoints": 132,
+      "seasonPoints": 140,
       "rank": 5
     },
     {
       "ownerName": "Jeremy Ogden",
-      "correct": 9,
-      "submitted": 14,
-      "incorrect": 5,
-      "missed": 1,
-      "seasonPoints": 129,
+      "correct": 6,
+      "submitted": 16,
+      "incorrect": 10,
+      "missed": 0,
+      "seasonPoints": 135,
       "rank": 6
     },
     {
@@ -65,7 +65,7 @@
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 15,
+      "missed": 16,
       "seasonPoints": 22,
       "rank": 7
     },
@@ -74,7 +74,7 @@
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 15,
+      "missed": 16,
       "seasonPoints": 21,
       "rank": 8
     },
@@ -83,7 +83,7 @@
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 15,
+      "missed": 16,
       "seasonPoints": 20,
       "rank": 9
     },
@@ -92,7 +92,7 @@
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 15,
+      "missed": 16,
       "seasonPoints": 12,
       "rank": 10
     },
@@ -101,7 +101,7 @@
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 15,
+      "missed": 16,
       "seasonPoints": 0,
       "rank": 11
     },
@@ -110,7 +110,7 @@
       "correct": 0,
       "submitted": 0,
       "incorrect": 0,
-      "missed": 15,
+      "missed": 16,
       "seasonPoints": 0,
       "rank": 11
     }
