@@ -251,7 +251,7 @@
       "Owner": "Bobby Killingbeck"
     },
     {
-      "Times": 19,
+      "Times": 18,
       "Owner": "Kristen Hazen"
     },
     {
@@ -296,10 +296,6 @@
     },
     {
       "Times": 4,
-      "Owner": "Casey Splane"
-    },
-    {
-      "Times": 4,
       "Owner": "Cody Box"
     },
     {
@@ -309,6 +305,10 @@
     {
       "Times": 3,
       "Owner": "Brandon Becker"
+    },
+    {
+      "Times": 3,
+      "Owner": "Casey Splane"
     },
     {
       "Times": 3,
@@ -1631,8 +1631,7 @@
       "Week 11": 5,
       "Week 12": 4,
       "Week 13": 4,
-      "Week 14": 6,
-      "Week 16": 0
+      "Week 14": 6
     },
     {
       "VPs": 76,
@@ -1654,8 +1653,7 @@
       "Week 11": 4,
       "Week 12": 2,
       "Week 13": 4,
-      "Week 14": 2,
-      "Week 16": 0
+      "Week 14": 2
     },
     {
       "VPs": 62,
@@ -1677,8 +1675,7 @@
       "Week 11": 1,
       "Week 12": 0,
       "Week 13": 0,
-      "Week 14": 0,
-      "Week 16": 0
+      "Week 14": 0
     },
     {
       "VPs": 62,
@@ -1700,8 +1697,7 @@
       "Week 11": 4,
       "Week 12": 1,
       "Week 13": 4,
-      "Week 14": 4,
-      "Week 16": 0
+      "Week 14": 4
     },
     {
       "VPs": 60,
@@ -1723,8 +1719,7 @@
       "Week 11": 0,
       "Week 12": 1,
       "Week 13": 3,
-      "Week 14": 4,
-      "Week 16": 0
+      "Week 14": 4
     },
     {
       "VPs": 60,
@@ -1746,8 +1741,7 @@
       "Week 11": 4,
       "Week 12": 4,
       "Week 13": 0,
-      "Week 14": 3,
-      "Week 16": 0
+      "Week 14": 3
     },
     {
       "VPs": 57,
@@ -1769,8 +1763,7 @@
       "Week 11": 2,
       "Week 12": 3,
       "Week 13": 4,
-      "Week 14": 0,
-      "Week 16": 0
+      "Week 14": 0
     },
     {
       "VPs": 53,
@@ -1792,8 +1785,7 @@
       "Week 11": 0,
       "Week 12": 0,
       "Week 13": 3,
-      "Week 14": 3,
-      "Week 16": 0
+      "Week 14": 3
     },
     {
       "VPs": 51,
@@ -1815,8 +1807,7 @@
       "Week 11": 4,
       "Week 12": 1,
       "Week 13": 1,
-      "Week 14": 1,
-      "Week 16": 0
+      "Week 14": 1
     },
     {
       "VPs": 50,
@@ -1838,8 +1829,7 @@
       "Week 11": 0,
       "Week 12": 0,
       "Week 13": 0,
-      "Week 14": 0,
-      "Week 16": 0
+      "Week 14": 0
     },
     {
       "VPs": 40,
@@ -1861,8 +1851,7 @@
       "Week 11": 0,
       "Week 12": 4,
       "Week 13": 0,
-      "Week 14": 5,
-      "Week 16": 0
+      "Week 14": 5
     },
     {
       "VPs": 26,
@@ -1884,8 +1873,7 @@
       "Week 11": 4,
       "Week 12": 4,
       "Week 13": 1,
-      "Week 14": 0,
-      "Week 16": 0
+      "Week 14": 0
     }
   ]
 }
