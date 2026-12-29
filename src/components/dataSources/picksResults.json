@@ -1,63 +1,63 @@
 {
   "season": 2026,
-  "week": 15,
+  "week": 16,
   "poolName": "The COVID-12",
   "sourceUrl": "https://picks.cbssports.com/football/pickem/pools/kbxw63b2ge3dkmrzgm2dm===/standings",
   "games": 16,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-29",
   "standings": [
     {
-      "ownerName": "Cody Box",
-      "correct": 9,
+      "ownerName": "Freeman Puthavongsa",
+      "correct": 13,
       "submitted": 16,
-      "incorrect": 7,
+      "incorrect": 3,
       "missed": 0,
-      "seasonPoints": 147,
+      "seasonPoints": 160,
       "rank": 1
     },
     {
-      "ownerName": "Freeman Puthavongsa",
-      "correct": 8,
+      "ownerName": "Cody Box",
+      "correct": 12,
       "submitted": 16,
-      "incorrect": 8,
+      "incorrect": 4,
       "missed": 0,
-      "seasonPoints": 147,
-      "rank": 1
+      "seasonPoints": 159,
+      "rank": 2
     },
     {
       "ownerName": "Brent Ogden",
-      "correct": 6,
+      "correct": 11,
       "submitted": 16,
-      "incorrect": 10,
+      "incorrect": 5,
       "missed": 0,
-      "seasonPoints": 145,
+      "seasonPoints": 156,
       "rank": 3
     },
     {
       "ownerName": "Met Nagatani",
+      "correct": 11,
+      "submitted": 16,
+      "incorrect": 5,
+      "missed": 0,
+      "seasonPoints": 155,
+      "rank": 4
+    },
+    {
+      "ownerName": "Jeremy Ogden",
       "correct": 10,
       "submitted": 16,
       "incorrect": 6,
       "missed": 0,
-      "seasonPoints": 144,
-      "rank": 4
-    },
-    {
-      "ownerName": "Justin Gutierrez",
-      "correct": 8,
-      "submitted": 16,
-      "incorrect": 8,
-      "missed": 0,
-      "seasonPoints": 140,
+      "seasonPoints": 145,
       "rank": 5
     },
     {
-      "ownerName": "Jeremy Ogden",
-      "correct": 6,
-      "submitted": 16,
-      "incorrect": 10,
-      "missed": 0,
-      "seasonPoints": 135,
+      "ownerName": "Justin Gutierrez",
+      "correct": 0,
+      "submitted": 0,
+      "incorrect": 0,
+      "missed": 16,
+      "seasonPoints": 140,
       "rank": 6
     },
     {
