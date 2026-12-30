@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { google } from 'googleapis';
+import { isRegularSeasonWeek, LAST_REGULAR_SEASON_WEEK } from './audit-history-policy.mjs';
 
 const SPREADSHEET_ID = process.env.GOOGLE_SHEETS_ID || '1yQFArN8lOXTe7Y-dO450kdRqLFS8L2zkf2pcNNL34fU';
 const LOG_SHEET = '_Automation Log';
@@ -55,6 +55,7 @@ function upsertWeeklyRecord(rows, season, week, result, limit, ascending = false
 function buildSnapshot(espn, mfl, week) {
   const highPointWins = new Map();
   for (const weekly of espn.completedWeeks) {
+    if (!isRegularSeasonWeek(weekly.week) || weekly.week > week) continue;
     const highest = [...weekly.results].sort((a, b) => b.score - a.score)[0];
     if (highest) highPointWins.set(ownerKey(highest.ownerName), (highPointWins.get(ownerKey(highest.ownerName)) || 0) + 1);
   }
@@ -74,12 +75,21 @@ async function ensureLogSheet(sheets, metadata) {
   await sheets.spreadsheets.values.update({ spreadsheetId: SPREADSHEET_ID, range: `'${LOG_SHEET}'!A1:D1`, valueInputOption: 'RAW', requestBody: { values: [['Season', 'Week', 'Processed At', 'Snapshot JSON']] } });
 }
 
-export async function updateHistoricalGoogleSheet({ season, week, espn, mfl, root }) {
-  if (!process.env.GOOGLE_SERVICE_ACCOUNT_JSON) throw new Error('GOOGLE_SERVICE_ACCOUNT_JSON is required to update the historical Google Sheet.');
-  let credentials;
-  try { credentials = JSON.parse(process.env.GOOGLE_SERVICE_ACCOUNT_JSON); } catch { throw new Error('GOOGLE_SERVICE_ACCOUNT_JSON is not valid JSON.'); }
-  const auth = new google.auth.GoogleAuth({ credentials, scopes: ['https://www.googleapis.com/auth/spreadsheets'] });
-  const sheets = google.sheets({ version: 'v4', auth });
+export async function updateHistoricalGoogleSheet({ season, week, espn, mfl, root, sheetsClient }) {
+  // Defense in depth for callers other than weekly-audit. Fail before credentials,
+  // Google API calls, log updates, or local record writes.
+  if (!isRegularSeasonWeek(week)) {
+    throw new Error(`Historical updates are restricted to regular-season Weeks 1–${LAST_REGULAR_SEASON_WEEK}; received Week ${week}.`);
+  }
+  let sheets = sheetsClient;
+  if (!sheets) {
+    if (!process.env.GOOGLE_SERVICE_ACCOUNT_JSON) throw new Error('GOOGLE_SERVICE_ACCOUNT_JSON is required to update the historical Google Sheet.');
+    let credentials;
+    try { credentials = JSON.parse(process.env.GOOGLE_SERVICE_ACCOUNT_JSON); } catch { throw new Error('GOOGLE_SERVICE_ACCOUNT_JSON is not valid JSON.'); }
+    const { google } = await import('googleapis');
+    const auth = new google.auth.GoogleAuth({ credentials, scopes: ['https://www.googleapis.com/auth/spreadsheets'] });
+    sheets = google.sheets({ version: 'v4', auth });
+  }
   const metadata = await sheets.spreadsheets.get({ spreadsheetId: SPREADSHEET_ID, fields: 'sheets.properties' });
   await ensureLogSheet(sheets, metadata);
 
@@ -90,7 +100,12 @@ export async function updateHistoricalGoogleSheet({ season, week, espn, mfl, roo
   const sheet14Raw = valuesBySheet.get('Sheet14') || [];
   const sheet14Extras = new Map(sheet14Raw.slice(1).map((row) => [ownerKey(row[1]), row.slice(4)]));
   const logRows = valuesBySheet.get(LOG_SHEET) || [];
-  const priorLog = logRows.slice(1).filter((row) => Number(row[0]) === season).sort((a, b) => Number(b[1]) - Number(a[1]))[0];
+  // Reverse the append order before the stable week sort so repeated corrections
+  // to the same week use the newest snapshot, not the first one ever logged.
+  const priorLog = logRows.slice(1).filter((row) => Number(row[0]) === season).reverse().sort((a, b) => Number(b[1]) - Number(a[1]))[0];
+  if (priorLog && (!isRegularSeasonWeek(Number(priorLog[1])) || Number(priorLog[1]) > week)) {
+    throw new Error(`Historical update refused: the ${season} automation log already contains Week ${priorLog[1]}. Reconcile that snapshot before writing Week ${week}.`);
+  }
   const previousSnapshot = priorLog?.[3] ? JSON.parse(priorLog[3]) : null;
 
   // Consolidate earlier username-based rows before applying snapshot differences.
@@ -155,7 +170,7 @@ export async function updateHistoricalGoogleSheet({ season, week, espn, mfl, roo
 
   const vpRows = data.VPs;
   if (!previousSnapshot) {
-    for (const row of vpRows) for (let weekNumber = 1; weekNumber <= 14; weekNumber += 1) row[`Week ${weekNumber}`] = '';
+    for (const row of vpRows) for (let weekNumber = 1; weekNumber <= LAST_REGULAR_SEASON_WEEK; weekNumber += 1) row[`Week ${weekNumber}`] = '';
   }
   for (const team of snapshot.mfl) {
     const currentOwner = firstName(team.ownerName);
@@ -179,7 +194,7 @@ export async function updateHistoricalGoogleSheet({ season, week, espn, mfl, roo
     ['Sheet4', ['Points', 'Owner', 'Year']], ['Sheet7', ['Wins', 'Owner', 'Year']], ['Sheet8', ['Losses', 'Owner', 'Year']],
     ['Sheet9', ['Points', 'Owner', 'Year']], ['Sheet11', ['Points', 'Owner', 'Year']], ['Sheet12', ['Winning %', 'Wins', 'Losses', 'Owner']],
     ['Sheet14', ['Points', 'Owner', 'Seasons', 'Average/Season']],
-    ['VPs', ['VPs', 'Owner', 'Seasons (of 3)', 'Year 1', 'Year 2', 'Year 3', ...Array.from({ length: 14 }, (_, index) => `Week ${index + 1}`)]],
+    ['VPs', ['VPs', 'Owner', 'Seasons (of 3)', 'Year 1', 'Year 2', 'Year 3', ...Array.from({ length: LAST_REGULAR_SEASON_WEEK }, (_, index) => `Week ${index + 1}`)]],
   ];
   const columnName = (count) => {
     let value = count;

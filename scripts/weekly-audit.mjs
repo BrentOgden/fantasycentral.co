@@ -1,9 +1,10 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { updateHistoricalGoogleSheet } from './google-sheets-history.mjs';
+import { resolveAuditSeason, historySkipReason } from './audit-history-policy.mjs';
 
 const ROOT = process.cwd();
-const season = Number(process.env.SEASON || new Date().getFullYear());
+const season = resolveAuditSeason(process.env.SEASON);
 const espnLeagueId = process.env.ESPN_LEAGUE_ID || '249295';
 const mflLeagueId = process.env.MFL_LEAGUE_ID || '63794';
 const espnSwid = process.env.ESPN_SWID;
@@ -248,7 +249,9 @@ async function updateWeeklyRecords(espn) {
 }
 
 const espnRaw = await fetchJson(espnUrl(), { headers: { Cookie: `SWID=${espnSwid}; espn_s2=${espnS2}` } });
-const week = number(process.env.WEEK) || getEspnWeek(espnRaw);
+const latestCompletedWeek = getEspnWeek(espnRaw);
+const week = number(process.env.WEEK) || latestCompletedWeek;
+const skipHistory = historySkipReason(week, latestCompletedWeek);
 process.env.AUDIT_WEEK = String(week);
 const [mflLeagueRaw, mflStandingsRaw, mflResultsRaw] = await Promise.all([
   fetchJson(mflUrl('league')),
@@ -263,8 +266,14 @@ const mflStandings = normalizeMflLeague(mflLeagueRaw, mflStandingsRaw);
 const mflMatchups = normalizeMflMatchups(mflResultsRaw, mflStandings);
 if (espn.standings.length < 2 || mflStandings.length < 2) throw new Error('Audit refused to write incomplete standings data.');
 
-const recordChanges = await updateWeeklyRecords(espn);
-const sheetUpdate = await updateHistoricalGoogleSheet({ season, week, espn, mfl: { standings: mflStandings }, root: ROOT });
+// Weekly results and awards still publish during the playoffs, but the
+// corrected regular-season records, workbook, and snapshot log are untouched.
+let recordChanges = [];
+let sheetUpdate = null;
+if (!skipHistory) {
+  recordChanges = await updateWeeklyRecords(espn);
+  sheetUpdate = await updateHistoricalGoogleSheet({ season, week, espn, mfl: { standings: mflStandings }, root: ROOT });
+}
 const generatedAt = new Date().toISOString();
 const weeklyData = {
   season,
@@ -285,8 +294,10 @@ const report = [
   '',
   `- ESPN: ${espn.matchups.length} matchups, ${espn.standings.length} teams`,
   `- MFL: ${mflMatchups.length} matchups, ${mflStandings.length} teams`,
-  `- Record changes: ${recordChanges.length ? recordChanges.join('; ') : 'none'}`,
-  `- Google Sheet: updated ${sheetUpdate.updatedTabs.length} historical-stat tabs and logged ${season} Week ${week}`,
+  `- Record changes: ${skipHistory ? `skipped — ${skipHistory}` : recordChanges.length ? recordChanges.join('; ') : 'none'}`,
+  skipHistory
+    ? `- Google Sheet: skipped historical updates and log writes — ${skipHistory}`
+    : `- Google Sheet: updated ${sheetUpdate.updatedTabs.length} historical-stat tabs and logged ${season} Week ${week}`,
   `- Warnings: ${weeklyData.warnings.length ? weeklyData.warnings.join('; ') : 'none'}`,
   '',
   '## ESPN results',

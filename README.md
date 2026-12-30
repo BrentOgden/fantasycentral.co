@@ -49,10 +49,16 @@ Never add these values to `.env` files that are committed to the repository or t
 Each successful run updates:
 
 - `src/components/dataSources/weeklyData.json`
-- `src/sheetsData.json` when a new weekly high/low record is verified
+- `src/sheetsData.json` when the latest completed regular-season week is reconciled
 - `reports/weekly/<season>-week-<week>.md`
 
-The same verified run also updates the historical Scoring Records workbook. It refreshes career wins, losses, winning percentage, high-point wins, season totals, weekly scoring records, career points, and MFL victory points. `Sheet13` (money won) is intentionally excluded. A hidden `_Automation Log` tab stores the last applied season snapshot so reruns and stat corrections apply only the net difference instead of double-counting results.
+The historical Scoring Records workbook is updated **only for the latest completed regular-season week (Weeks 1–14)**. It refreshes career wins, losses, winning percentage, high-point wins, season totals, weekly scoring records, career points, and MFL victory points. `Sheet13` (money won) is intentionally excluded. A hidden `_Automation Log` tab stores the last applied season snapshot so reruns and stat corrections apply only the net difference instead of double-counting results. A newer or playoff snapshot in the same season's log blocks a backdated write until the log and historical totals have been reconciled.
+
+In Weeks 15 and later, weekly results, standings, awards, and the Markdown report still publish, but the historical site snapshot, Google Sheet, and automation log are not written. A manual audit of an older week also skips history because the provider's cumulative standings are current rather than historical. The report explicitly identifies skipped historical updates.
+
+When the `season` input is blank, January and February audits use the previous calendar year's NFL season (for example, January 2027 audits the 2026 season); an explicit season input always takes precedence.
+
+Run the offline audit safeguard tests with `npm run test:audit`. The scheduled workflow runs these tests before fetching live data or writing the workbook.
 
 ---
 

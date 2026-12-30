@@ -66,6 +66,10 @@ jobs:
         if: steps.schedule.outputs.run == 'true'
         run: npm ci
 
+      - name: Test audit history safeguards (offline)
+        if: steps.schedule.outputs.run == 'true'
+        run: npm run test:audit
+
       - name: Fetch, audit, and update league data
         if: steps.schedule.outputs.run == 'true'
         env:
